@@ -77,7 +77,7 @@ const App: React.FC = () => {
                 G
               </div>
               <div>
-                <h1 className="text-lg md:text-xl font-bold text-gray-900 leading-tight">革泰 (Getai) VI Console</h1>
+                <h1 className="text-lg md:text-xl font-bold text-gray-900 leading-tight">革泰  VI Console</h1>
                 <p className="hidden md:block text-[10px] text-gray-500 uppercase tracking-wider font-medium">Project Phase: Execution (Deadline: Dec 28)</p>
               </div>
             </div>

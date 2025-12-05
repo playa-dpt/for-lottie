@@ -288,7 +288,7 @@ const Dashboard: React.FC = () => {
                    <div className="group hover:bg-gray-50 p-2 rounded transition-colors">
                       <div className="flex items-baseline justify-between">
                          <div className="text-sm text-gray-600 leading-snug">Level 3: 正文内容区域。行距设定为 1.3-1.5 倍，确保投影仪环境下清晰可读。</div>
-                         <div className="text-xs text-gray-400 font-mono ml-2 whitespace-nowrap">14pt+</div>
+                         <div className="text-xs text-gray-400 font-mono ml-2 whitespace-nowrap">16pt+</div>
                       </div>
                    </div>
                 </div>
@@ -321,15 +321,31 @@ const Dashboard: React.FC = () => {
               <div className="mt-8 pt-6 border-t border-gray-100">
                  <div className="bg-gradient-to-r from-blue-600 to-blue-700 rounded-xl shadow-lg p-5 text-white relative overflow-hidden">
                     <div className="relative z-10">
-                      <h3 className="font-bold text-base mb-2 flex items-center">
+                      <h3 className="font-bold text-base mb-4 flex items-center">
                         <Send size={16} className="mr-2"/> 下一步行动
                       </h3>
-                      <ul className="space-y-2 text-xs opacity-90 mb-4">
+                      <ul className="space-y-4 text-xs opacity-90 mb-6">
                         <li className="flex items-start">
-                           <span className="mr-1.5">•</span> <strong>12月10日前：</strong>提交进度排期表
+                           <span className="mr-2 flex-shrink-0 mt-0.5">•</span> 
+                           <strong>12月10日前：</strong>提交进度排期表
                         </li>
-                        <li className="flex items-start">
-                           <span className="mr-1.5">•</span> <strong>PPT动工前：</strong>提供3-5张 Moodboard
+                        <li className="flex flex-col items-start">
+                           <div className="flex items-start">
+                              <span className="mr-2 flex-shrink-0 mt-0.5">•</span> 
+                              <span><strong>PPT及其他物料动工前：</strong>提供3-5组情绪板和结构参考。</span>
+                           </div>
+                           <div className="mt-3 pl-4 space-y-3 text-[10px] leading-relaxed bg-blue-800/20 p-3 rounded border border-blue-400/30 w-full">
+                               <div>
+                                   <strong className="text-white block mb-1">A. 情绪板 (Moodboard) — 决定“感觉”</strong>
+                                   <p className="opacity-90 mb-1">重点：配色、质感、光影、氛围。</p>
+                                   <p className="opacity-70 italic">例：保时捷内饰(精致/机械)、晨光森林(生机/自然)。<br/>作用：确认底色(深/浅)与图片风格(写实/插画)。</p>
+                               </div>
+                               <div>
+                                   <strong className="text-white block mb-1">B. 结构参考 (Structure) — 决定“形式”</strong>
+                                   <p className="opacity-90 mb-1">重点：排版骨架、字体层级、图表、留白。</p>
+                                   <p className="opacity-70 italic">例：Behance网页设计(栅格)、彭博社图表(可视化)。<br/>作用：确认排版规则与复杂图表画法。</p>
+                               </div>
+                           </div>
                         </li>
                       </ul>
                       <button 
